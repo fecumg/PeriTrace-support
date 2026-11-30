@@ -33,9 +33,9 @@
     <header class="page-header">
       <h1>Need a hand with <span style="white-space: nowrap;">PeriTrace?</span></h1>
       <p>We're here to help you get the most out of your PeriTrace experience.</p>
-      <p class="updated-tag">Last updated: October 29, 2026
+      <p class="updated-tag">Last updated: December 1, 2026
         <br>
-        <strong>for version 1.2</strong>
+        <strong>for version 1.3</strong>
       </p>
       <span class="stitch" aria-hidden="true"></span>
     </header>
@@ -56,11 +56,13 @@
           <div class="faq-a-wrap">
             <div class="faq-a-inner">
               <div class="faq-a">
-                <p>PeriTrace requires an iPhone that supports ARKit.</p>
-                <p>iPhone models equipped with <strong>LiDAR</strong> are <strong>strongly recommended</strong> for
-                  more accurate tracing and a smoother experience.</p>
+                <p>PeriTrace requires iPhone models that support ARKit <i>(iPhone 6S and newer)</i>.</p>
+                <p>iPhone models equipped with <strong>LiDAR</strong> <i>(iPhone 12 Pro and newer Pro models)</i> are
+                  <strong>strongly recommended</strong> for more accurate tracing and a smoother experience.
+                </p>
                 <p>PeriTrace supports <strong>iOS 18.6 and later</strong>.</p>
-                <p>Version 1.2 introduces support for iPhone Duo and landscape orientation.</p>
+                <p>Version 1.2 <i>(October 29, 2026)</i> introduces support for iPhone Duo and landscape orientation.
+                </p>
               </div>
             </div>
           </div>
@@ -76,13 +78,17 @@
           <div class="faq-a-wrap">
             <div class="faq-a-inner">
               <div class="faq-a">
-                <p>PeriTrace provides a pattern-oriented management system. Adding a new pattern means adding a pattern
-                  set that may later contain up to 40 pattern pieces. The limited pattern piece quantity preserves
-                  smooth user experience. If your physical pattern contains more than <strong>40 pieces</strong>,
-                  consider splitting it into multiple patterns in PeriTrace.</p>
+                <img class="screen-recording-right" src="images/Peri_Pattern_Management.gif" alt="Pattern Management" />
+                <p>
+                  PeriTrace provides a pattern-oriented management system. Adding a new pattern means adding a pattern
+                  set that may later contain up to <strong>40 pattern pieces</strong>. The limited pattern piece
+                  quantity preserves
+                  smooth user experience. If your physical pattern contains more than 40 pieces,
+                  consider splitting it into multiple patterns in PeriTrace.
+                </p>
                 <p>On the Home screen:</p>
                 <ul>
-                  <li><strong>Add a new pattern:</strong> Tap the Add New <span class="button btn-capsule"><span
+                  <li><strong>Add a new pattern:</strong> Tap the Add New Pattern <span class="button btn-capsule"><span
                         class="material-symbols-outlined">note_add</span></span> button at the bottom of the screen.
                   </li>
                   <li><strong>Rename or delete:</strong> Swipe a pattern left or right to reveal the Rename <span
@@ -110,15 +116,17 @@
           <div class="faq-a-wrap">
             <div class="faq-a-inner">
               <div class="faq-a">
+                <img class="screen-recording-right" src="images/Peri_Manual_Tracing.gif" alt="Manual Tracing" />
                 <p>Open a pattern from the Home screen, then tap the Trace <span class="button btn-capsule"><span
                       class="material-symbols-outlined">filter_center_focus</span></span> button at the bottom right to
                   open the AR camera. You may be asked to grant camera access.</p>
                 <p>PeriTrace currently allows you to trace one pattern piece each time you open the AR tracing camera.
                 </p>
-                <p>In the camera view, move your phone slowly back and forth over a flat, horizontal surface until the
+                <p>In the AR tracing view, move your phone slowly back and forth over a flat, horizontal surface until
+                  the
                   reticle appears flat on the surface. You can now start tracing your pattern piece.</p>
 
-                <div class="sub-note important">
+                <div class="sub-note important clear-both">
                   <p><strong><i><u>IMPORTANT:</u></i> </strong></p>
                   <p><strong><i><u>* The reticle must be perfectly flat on the surface for accurate tracing.</u></i>
                     </strong></p>
@@ -129,20 +137,29 @@
                 <p><strong><i><u>The current version of the app supports two manual tracing features:</u></i> </strong>
                 </p>
                 <ul>
-                  <li><strong>Vertex tracing:</strong> Aim the reticle at the outline or seam line and tap the Trace
+                  <li>
+                    <strong>Vertex tracing:</strong> Aim the reticle at the outline or seam line and tap the Trace
                     Vertices <span class="button btn-capsule"><img src="images/Peri_Vertices.png" width="20"
                         alt="Trace Vertices" /></span> button at the bottom right of the screen, to capture vertices
                     one by one. Vertices will connect automatically. A dashed
                     line will close the shape between your first and last vertices, so you do not need to close it
-                    manually.</li>
-                  <li><strong>Marking:</strong> Aim the reticle at a mark on the physical pattern piece and tap the Mark
+                    manually.
+                    <ul>
+                      <li>
+                        <p><strong>Repeated vertex tracing:</strong> Starting with version 1.3 <i>(December 1, 2026)</i>, you can press and hold the Trace Vertices <span class="button btn-capsule"><img src="images/Peri_Vertices.png" width="20"
+                        alt="Trace Vertices" /></span> button to repeatedly capture vertices at 0.5-second intervals. This feature is designed to work with the new <a href="#aim-assist">Aim Assist</a> feature, which is also introduced in this version, helping you capture vertices more efficiently while minimizing the risk of losing a snap due to camera shake caused by screen tapping.</p>
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <strong>Marking:</strong> Aim the reticle at a mark on the physical pattern piece and tap the Mark
                     <span class="button btn-circle"><span><img src="images/Peri_Mark.png" width="5"
                           alt="Trace Mark" /></span></span> button. Marks stand alone and never connect to vertices or
                     other
                     marks.
                   </li>
                 </ul>
-                <br>
+
                 <p><strong><i><u>Finishing or Cancelling a Trace:</u></i> </strong></p>
                 <ul>
                   <li>
@@ -159,7 +176,7 @@
                   </li>
                   <li>
                     <p><strong>Cancel tracing:</strong> Tap the Dismiss <span class="button btn-circle cancel"><span
-                          class="material-symbols-outlined">keyboard_arrow_down</span></span> button at the top left of
+                          class="material-symbols-outlined">keyboard_arrow_left</span></span> button at the top left of
                       the screen. You will return to pattern canvas without saving a new piece.</p>
                   </li>
                 </ul>
@@ -169,50 +186,56 @@
         </div>
 
         <!-- Q4 -->
-        <div class="faq-item">
+        <div id="aim-assist" class="faq-item">
           <button class="faq-q" aria-expanded="false">
             <span class="faq-tag">Q04</span>
-            <span class="faq-q-text">How do I capture images of a traced polygon?</span>
+            <span class="faq-q-text">How does Aim Assist work?</span>
             <span class="faq-marker" aria-hidden="true"></span>
           </button>
           <div class="faq-a-wrap">
             <div class="faq-a-inner">
               <div class="faq-a">
-                <p><strong>Manual high-resolution image capture:</strong> Version 1.2 introduces the ability to capture
-                  high-resolution images of the area enclosed by a traced polygon.</p>
+                <p>
+                  Version 1.3 <i>(December 1, 2026)</i> introduces the Aim Assist feature, which helps you trace
+                  vertices
+                  more accurately and efficiently.
+                </p>
+                <img class="block-image aim-assist" src="images/Peri_Aim_Assist.gif" alt="Aim Assist" />
+                <br <p><strong><i><u>How it works:</u></i> </strong></p>
                 <ul>
-                  <li>
-                    <p><strong>Availability:</strong> Image capture is available during manual tracing once at least 3
-                      vertices have been traced to form a polygon. The Capture <span
-                        class="button btn-capsule btn-capsule-soft"><img src="images/Peri_Capture.png" width="15"
-                          alt="Capture" /></span> button is disabled after automatic contour detection. Image capture is
-                      also unavailable for a self-intersecting polygon.
-                    </p>
+                  <li><strong>Outline snapping:</strong> When you aim the reticle at the outline of a pattern piece that
+                    contrasts with its background, Aim Assist detects the outline and automatically snaps the reticle to
+                    it.</li>
+                  <li><strong>Detection frequency:</strong>
+                    <ul>
+                      <li>
+                        Aim Assist uses a detection algorithm that continuously scans the camera feed for outlines. The
+                        detection frequency is displayed on the Aim Assist switch <span
+                          class="material-symbols-outlined">toggle_on</span>.
+                      </li>
+                      <li>
+                        Aim Assist performs best at a detection frequency of 60 Hz.
+                      </li>
+                      <li>
+                        The detection frequency may decrease when your iPhone heats up due to the computational intensity of the feature, or when Low Power Mode is enabled. Holding the camera closer to the surface may also reduce the detection frequency because a larger area need to be scannedt.
+                      </li>
+                      <li>
+                        Aim Assist can still work effectively with frequencies above 30 Hz,
+                        although its responsiveness may be reduced.
+                      </li>
+                      <li>
+                        Aim Assist does not work when the perpendicular distance between the camera and the surface is less than 30 cm.
+                      </li>
+                    </ul>
+
                   </li>
-                  <li>
-                    <p><strong>Image capture:</strong> The Capture <span
-                        class="button btn-capsule btn-capsule-soft"><img src="images/Peri_Capture.png" width="15"
-                          alt="Capture" /></span> button allows you to capture up to 10 high-resolution images of
-                      different areas within the polygon. The captured region is highlighted in semi-transparent red.
-                      The images will then be processed and merged into a single image.</p>
+                  <li><strong>Aim Assist switch:</strong> You can turn Aim Assist on or off using the switch <span
+                      class="material-symbols-outlined">toggle_on</span> at the bottom-right corner of the AR tracing
+                    view, above the Redo <span class="button btn-circle redo"><span
+                        class="material-symbols-outlined">redo</span></span> button. Aim Assist is enabled by default.
+                    The switch also displays the current detection frequency.
                   </li>
                 </ul>
-                <div class="sub-note important">
-                  <p><strong><i><u>NOTES:</u></i> </strong></p>
-                  <ul>
-                    <li>
-                      <p>The traced polygon must not intersect itself. A valid polygon is filled with a semi-transparent color that adapts to the system appearance.</p>
-                    </li>
-                    <li>
-                      <p>You can continue tracing more vertices after capturing images. The captured region will be
-                        recalculated accordingly. If the polygon becomes self-intersecting, its fill will disappear and
-                        the captured images will be discarded.</p>
-                    </li>
-                    <li>
-                      <p>Unlike automatic image capture performed during contour detection, manual image capture plays a shutter sound.</p>
-                    </li>
-                  </ul>
-                </div>
               </div>
             </div>
           </div>
@@ -222,20 +245,85 @@
         <div class="faq-item">
           <button class="faq-q" aria-expanded="false">
             <span class="faq-tag">Q05</span>
+            <span class="faq-q-text">How do I capture images of a traced polygon?</span>
+            <span class="faq-marker" aria-hidden="true"></span>
+          </button>
+          <div class="faq-a-wrap">
+            <div class="faq-a-inner">
+              <div class="faq-a">
+                <img class="screen-recording-right" src="images/Peri_Image_Capture.gif" alt="Image Capture" />
+                <p><strong>Manual high-resolution image capture:</strong> Version 1.2 <i>(October 29, 2026)</i>
+                  introduces the ability to capture
+                  high-resolution images of the area enclosed by a traced polygon.</p>
+                <ul>
+                  <li>
+                    <p><strong>Availability:</strong> Image capture is available during manual tracing once at least 3
+                      vertices have been traced to form a polygon. The Capture <span
+                        class="button btn-capsule btn-capsule-soft"><img src="images/Peri_Capture.png" width="15"
+                          alt="Capture" /></span> button is disabled after Contour Detection. Image capture is
+                      also unavailable if the polygon is self-intersecting.
+                    </p>
+                  </li>
+                  <li>
+                    <p><strong>Image capture:</strong> The Capture <span
+                        class="button btn-capsule btn-capsule-soft"><img src="images/Peri_Capture.png" width="15"
+                          alt="Capture" /></span> button allows you to capture up to 10 high-resolution images of
+                      different areas within the polygon. The captured region is highlighted in semi-transparent red.
+                      The images will then be processed and merged into a single image.</p>
+                  </li>
+                  <li>
+                  <p><strong>Arbitrary camera angle:</strong> You can capture images manually from any angle. PeriTrace automatically processes them to correct the perspective, produce a top-down view, and fit the merged image to the traced polygon.</p>
+                  </li>
+                </ul>
+                <div class="sub-note">
+                  <p><strong>Image visibility:</strong></p>
+                  <p>The captured image is fitted to the traced polygon in the canvas. You can show or hide captured
+                    images using the image visibility setting in the top-right menu of the canvas screen. Learn more
+                    about the setting <a href="#piece-arrangement">here</a>. Exported files will include or exclude
+                    captured images
+                    according to this setting.</p>
+                </div>
+                <div class="sub-note important">
+                  <p><strong><i><u>NOTES:</u></i> </strong></p>
+                  <ul>
+                    <li>
+                      <p>The traced polygon must not intersect itself. A valid polygon is filled with a semi-transparent
+                        overlay that adapts its color to the system appearance.</p>
+                    </li>
+                    <li>
+                      <p>You can continue tracing more vertices after capturing images. The captured region will be
+                        recalculated accordingly. If the polygon becomes self-intersecting, its fill will disappear and
+                        the captured images will be discarded.</p>
+                    </li>
+                    <li>
+                      <p>Unlike automatic image capture performed during Contour Detection, manual image capture plays a
+                        shutter sound.</p>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Q6 -->
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span class="faq-tag">Q06</span>
             <span class="faq-q-text">How do I trace a pattern piece automatically?</span>
             <span class="faq-marker" aria-hidden="true"></span>
           </button>
           <div class="faq-a-wrap">
             <div class="faq-a-inner">
               <div class="faq-a">
-                <strong>Contour detection:</strong> PeriTrace automatically detects the outline of a pattern piece and
-                quickly plots
-                simplified vertices.
+                <img class="screen-recording-right" src="images/Peri_Contour_Detection.gif" alt="Contour Detection" />
+                <strong>Contour Detection:</strong> PeriTrace automatically detects the outline of a pattern piece and
+                quickly plots simplified vertices.
                 <ul>
                   <li>
-                    <p><strong>Activate contour detection:</strong> Point the camera at a pattern piece and long-press
+                    <p><strong>Activate Contour Detection:</strong> Point the camera at a pattern piece and long-press
                       the piece (for at least 0.5 seconds) to capture the outline's vertices. It may take a
-                      moment to capture the outline; moving your finger or releasing the press early will cancel the
+                      moment to capture the outline. Moving your finger or releasing the press early will cancel the
                       detection.
                     </p>
                   </li>
@@ -248,25 +336,26 @@
                   <li>
                     <p><strong>High contrast:</strong> The pattern piece must contrast significantly with the
                       background (e.g., a light pattern piece on a dark background, or vice versa). This ensures
-                      capture accuracy and prevents the camera from freezing due to vertex overloading.</p>
+                      capture accuracy and prevents the camera from freezing due to excessive vertex detection in a noisy background.</p>
                   </li>
                 </ul>
                 <div class="sub-note">
                   <p><strong>Automatic high-resolution image capture:</strong></p>
                   <p>PeriTrace can automatically capture a high-resolution image of the pattern piece
-                    during contour detection.</p>
+                    during Contour Detection.</p>
                   <ul>
                     <li>
-                      <p><strong>Automatically:</strong> Image capture is automatically triggered during contour
-                        detection. You do not need to adjust the camera to a specific angle or perform any
+                      <p><strong>Automatically:</strong> Image capture is automatically triggered during Contour
+                        Detection. You do not need to adjust the camera to a specific angle or perform any
                         additional action. The captured image is processed on-device and added to the pattern
                         piece in the canvas.</p>
                     </li>
                     <li>
                       <p><strong>Image visibility:</strong> The captured image is fitted to the detected pattern
                         contour. You can show or hide captured images using the image visibility setting in the
-                        top-right menu of the
-                        canvas screen. Exported files will include or exclude captured images according to this setting.
+                        top-right menu of the canvas screen. Learn more about the setting <a
+                          href="#piece-arrangement">here</a>. Exported files will include or exclude captured images
+                        according to this setting.
                       </p>
                     </li>
                   </ul>
@@ -285,10 +374,10 @@
           </div>
         </div>
 
-        <!-- Q6 -->
-        <div class="faq-item">
+        <!-- Q7 -->
+        <div id="piece-arrangement" class="faq-item">
           <button class="faq-q" aria-expanded="false">
-            <span class="faq-tag">Q06</span>
+            <span class="faq-tag">Q07</span>
             <span class="faq-q-text">How do I arrange pattern pieces on the canvas?</span>
             <span class="faq-marker" aria-hidden="true"></span>
           </button>
@@ -305,18 +394,75 @@
 
                 <p><strong><i><u>Managing pattern pieces:</u></i> </strong></p>
                 <ul>
-                  <li><strong>Move &amp; rotate a piece:</strong> Drag a pattern piece to reposition it, or use two
-                    fingers to rotate it.</li>
-                  <li><strong>Delete a piece:</strong> Long-press a pattern piece, then tap the Delete button in the
-                    tooltip <span class="button btn-plain"><img src="images/Peri_Tooltip.jpeg" height="30"
-                        alt="Canvas Tooltip" /></span></li>
+                  <li>
+                    <strong>Move &amp; rotate a piece:</strong> Drag a pattern piece to reposition it, or use two
+                    fingers to rotate it.
+                  </li>
+
+                  <li>
+                    <strong>Access pattern piece options:</strong> Long-press a pattern piece to summon the tooltip
+                    <img class="inline-image tooltip" src="images/Peri_Tooltip.png" alt="Canvas Tooltip" />.
+                    The selected pattern piece will be covered with a translucent red overlay. Tap anywhere outside the tooltip to dismiss it. The tooltip provides the following options.
+                    <ul>
+                      <li>
+                        <strong>Copy the piece:</strong> Tap the Copy
+                        <span class="material-symbols-outlined done">file_copy</span>
+                        button on the tooltip to copy the selected pattern piece to the clipboard. This button is only
+                        enabled when the selected piece hasn't been copied to the clipboard. The piece will then be
+                        covered with a translucent blue overlay.
+                      </li>
+                      <li>
+                        <strong>Cut the piece:</strong> Tap the Cut
+                        <span class="material-symbols-outlined warning">content_cut</span>
+                        button on the tooltip to copy the selected pattern piece to the clipboard and delete the
+                        original. This button is only enabled when the selected piece hasn't been copied to the
+                        clipboard.
+                      </li>
+                      <li>
+                        <strong>Remove the piece from the clipboard:</strong> Tap the Remove From Clipboard
+                        <span class="material-symbols-outlined semi-destructive">content_paste_off</span>
+                        button on the tooltip to remove the selected pattern piece from the clipboard. This button is
+                        only enabled when the selected piece is on the clipboard.
+                      </li>
+                      <li>
+                        <strong>Delete the piece:</strong> Tap the Delete
+                        <span class="material-symbols-outlined destructive">delete</span>
+                        button on the tooltip to delete the selected pattern piece.
+                      </li>
+                    </ul>
+                  </li>
+
+                  <li>
+                    <strong>Open the canvas menu:</strong> In the top-right corner of the canvas, you'll find a button
+                    displaying the number of pieces in the current pattern <img class="inline-image canvas-menu-button"
+                      src="images/Peri_Canvas_Menu_Button.png" alt="Canvas Menu Button" />. 
+                       Tap the button to open the canvas menu, which provides additional options for managing your pattern pieces.
+                       <img class="block-image canvas-menu" src="images/Peri_Canvas_Menu.png" alt="Canvas Menu" />
+                    <ul>
+                      <li>
+                        <strong>Show / hide images:</strong> Tap the <span
+                          class="material-symbols-outlined">image</span> Show Images or <span
+                          class="material-symbols-outlined">hide_image</span> Hide Images button to toggle the
+                        visibility of captured images on the canvas. This setting also affects exported files.
+                      </li>
+                      <li>
+                        <strong>Paste copied pieces:</strong> Tap the <span
+                          class="material-symbols-outlined">content_paste</span> Paste button to paste all pattern
+                        pieces from the clipboard. This button is only enabled when the clipboard contains at least one
+                        piece. The pasted piece will appear at the center of the screen. If they overlap with existing
+                        pieces, it will automatically move to the right of them. You can only paste the clipboard once.
+                        After pasting, the clipboard will be cleared automatically.
+                      </li>
+                      <li>
+                        <strong>Clear clipboard:</strong> Tap the <span
+                          class="material-symbols-outlined destructive">content_paste_off</span> Clear Clipboard button
+                        to remove all pattern pieces from the clipboard. This button is only enabled when the clipboard
+                        contains at least one piece.
+                      </li>
+                    </ul>
+                  </li>
                 </ul>
 
-                <div class="sub-note">
-                  <p><strong><i><u>Pro tip for high precision:</u></i> </strong></p>
-                  <p>When doubting a traced pattern piece's accuracy, try capturing it a few times. Stack all the
-                    captured pieces on top of each other on the canvas to find the average outline.</p>
-                </div>
                 <div class="sub-note important">
                   <p><strong><i><u>NOTE:</u></i> </strong></p>
                   <p>A single pattern canvas can hold up to 40 pattern pieces. If your physical pattern has more than 40
@@ -327,17 +473,19 @@
           </div>
         </div>
 
-        <!-- Q7 -->
+        <!-- Q8 -->
         <div class="faq-item">
           <button class="faq-q" aria-expanded="false">
-            <span class="faq-tag">Q07</span>
+            <span class="faq-tag">Q08</span>
             <span class="faq-q-text">Can I undo my actions?</span>
             <span class="faq-marker" aria-hidden="true"></span>
           </button>
           <div class="faq-a-wrap">
             <div class="faq-a-inner">
               <div class="faq-a">
-                <p><strong>Undo and redo:</strong> Version 1.2 now supports undo and redo for canvas actions, in
+                <img class="screen-recording-right" src="images/Peri_Action_Sequence.gif" alt="Action Sequence" />
+                <p><strong>Undo and redo:</strong> From version 1.2 <i>(October 29, 2026)</i>, PeriTrace supports undo
+                  and redo for canvas actions, in
                   addition to tracing actions.</p>
                 <p>On the canvas and tracing screens, you can undo your last action by tapping the Undo <span
                     class="button btn-circle undo"><span class="material-symbols-outlined">undo</span></span> button at
@@ -346,7 +494,7 @@
                       class="material-symbols-outlined">redo</span></span> button.
                 </p>
 
-                <div class="sub-note important">
+                <div class="sub-note important clear-both">
                   <p><strong><i><u>NOTE:</u></i> </strong></p>
                   <p>A contour detection action is counted as a single action.</p>
                 </div>
@@ -368,7 +516,10 @@
                     </li>
                     <li>
                       <p>When undoing or redoing all canvas actions, the animations play in reverse or forward sequence,
-                        respectively. Return to home screen to cancel the sequence.</p>
+                        respectively.</p>
+                    </li>
+                    <li>
+                      <p>While the animations are playing, canvas gestures are disabled.</p>
                     </li>
                   </ul>
                 </div>
@@ -377,16 +528,17 @@
           </div>
         </div>
 
-        <!-- Q8 -->
+        <!-- Q9 -->
         <div class="faq-item">
           <button class="faq-q" aria-expanded="false">
-            <span class="faq-tag">Q08</span>
+            <span class="faq-tag">Q09</span>
             <span class="faq-q-text">How do I export a pattern?</span>
             <span class="faq-marker" aria-hidden="true"></span>
           </button>
           <div class="faq-a-wrap">
             <div class="faq-a-inner">
               <div class="faq-a">
+                <img class="screen-recording-right" src="images/Peri_Export_Sheet.png" alt="Export Sheet" />
                 <p>PeriTrace exports your final pattern layout at an exact 1:1 scale, completely preserving your canvas
                   arrangement.</p>
 
@@ -400,8 +552,8 @@
                     your desired format to generate the file.</li>
                   <li><strong>Choose a destination:</strong> A standard iOS Share Sheet will appear after you select a
                     format. Choose where to send, save, or share your file.</li>
-                  <li><strong>Instant local backup:</strong> No matter what you choose in the Share Sheet, PeriTrace
-                    automatically saves or overwrites the file locally to:
+                  <li><strong>Instant local backup:</strong> Regardless of your choice in the Share Sheet, PeriTrace has
+                    already saved or overwritten the exported file locally at:
                     <br>
                     <strong>On My iPhone → PeriTrace → Exports</strong>
                   </li>
@@ -420,17 +572,27 @@
                 </div>
                 <div class="sub-note important">
                   <p><strong><i><u>NOTE:</u></i> </strong></p>
-                  <p>Exported files include or exclude images according to their visibility on the canvas.</p>
+                  <ul>
+                    <li>
+                      Exported files include or exclude images according to their visibility on the canvas. Learn more about the image visibility setting <a href="#piece-arrangement">here</a>.
+                    </li>
+                    <li>
+                      PDF and SVG exports are saved as individual files because these formats support embedded images.
+                      DXF exports, however, consist of a DXF file and separate image files stored in an Attachments
+                      folder, as DXF does not support embedded images. The DXF file references the images in that
+                      folder.
+                    </li>
+                  </ul>
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Q9 -->
+        <!-- Q10 -->
         <div class="faq-item">
           <button class="faq-q" aria-expanded="false">
-            <span class="faq-tag">Q09</span>
+            <span class="faq-tag">Q10</span>
             <span class="faq-q-text">How do I subscribe for unlimited exports?</span>
             <span class="faq-marker" aria-hidden="true"></span>
           </button>
@@ -448,13 +610,14 @@
                         class="material-symbols-outlined">eco</span> Guest Trial</span> button to open the paywall.</li>
                 </ul>
 
+                <img class="screen-recording-left" src="images/Peri_Paywall.png" alt="Paywall" />
                 <p>PeriTrace currently offers one premium plan for unlimited exports, which charges a monthly fee of
                   $3.99 and bills monthly. Payment will be charged to your Apple Account at confirmation of purchase.
                   The subscription automatically renews unless it is canceled at least 24 hours before the end of the
                   current billing period. You can manage and cancel your subscription at any time in your Apple Account
                   Settings.</p>
 
-                <div class="sub-note important">
+                <div class="sub-note important clear-both">
                   <p><strong><i><u>NOTE:</u></i> </strong></p>
                   <p>To access the paywall, ensure your pattern contains at least one pattern piece to enable the export
                     button. The link to the paywall is located in the export sheet.</p>
@@ -607,6 +770,25 @@
 
       status.classList.add('show');
       setTimeout(() => status.classList.remove('show'), 4000);
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', () => {
+        const target = document.querySelector(link.getAttribute('href'));
+
+        if (!target?.classList.contains('faq-item')) return;
+
+        const btn = target.querySelector('.faq-q');
+
+        target.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+
+        // Scroll the FAQ item into view
+        target.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start'
+        });
+      });
     });
   </script>
 
