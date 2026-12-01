@@ -520,10 +520,30 @@ section>.eyebrow {
    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
 }
 
+.overflow-hidden {
+   overflow: hidden;
+}
+
 @media (min-width: 768px) {
    .screen-recording-right, .screen-recording-left {
       width: 120px;
       border-radius: 12px;
+   }
+}
+
+#paywall-access-heading-above {
+   display: block;
+}
+#paywall-access-heading-blended {
+   display: none;
+}
+
+@media (min-width: 768px) {
+   #paywall-access-heading-above {
+      display: none;
+   }
+   #paywall-access-heading-blended {
+      display: block;
    }
 }
 
